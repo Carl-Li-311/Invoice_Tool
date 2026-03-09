@@ -1,0 +1,6 @@
+*.csv
+*.xlsx
+*.xls
+__pycache__/
+.DS_Store
+.streamlit/
